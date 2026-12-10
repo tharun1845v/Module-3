@@ -13,8 +13,22 @@ To write a Python program to check whether the string `"google"` is a **palindro
 
 ## 🧾 Program
 
-Add code here
+```python
+text = "google"
+reversed_text = text[::-1]
+
+if text == reversed_text:
+    print(f'"{text}" is a palindrome')
+else:
+    print(f'"{text}" is not a palindrome')
+```
 
 ## Output
 
+```text
+"google" is not a palindrome
+```
+
 ## Result
+
+Thus, the Python program to check whether the string `"google"` is a palindrome or not using slicing (`[::-1]`) without built-in palindrome functions was written, executed, and verified successfully.
